@@ -1,5 +1,4 @@
 # Binary-Classification-with-Neural-Networks-on-the-Census-Income-Dataset
-
 ## AIM
 
 To develop a binary classification model using PyTorch to predict whether an individual's annual income is greater than $50,000 or less than or equal to $50,000 using the Census Income Dataset.
